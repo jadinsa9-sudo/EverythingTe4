@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="src/style.css" />
+        <script type="module" src="/src/main.ts" defer></script>
+        <title>kanbants</title>
+    </head>
+    <body>
+        <section class="kanban-form">
+            <input type="text" id="task" placeholder="add task" />
+            col:
+            <input
+                type="number"
+                id="quantity"
+                name="quantity"
+                min="1"
+                max="6"
+                placeholder="1"
+            />
+            prio:
+            <input
+                type="number"
+                id="priority"
+                name="priority"
+                min="1"
+                max="10"
+                placeholder="1"
+            />
+            <button>Add</button>
+        </section>
+
+        <section class="kanban-filter">
+            <label for="priority-filter">Filter priority:</label>
+            <input
+                type="number"
+                id="priority-filter"
+                min="1"
+                max="10"
+                placeholder="All"
+            />
+        </section>
+
+        <section class="kanban-container">
+            <div class="kanban-col">
+
+            </div>
+            <div class="kanban-col">
+
+            </div>
+            <div class="kanban-col">
+
+            </div>
+            <div class="kanban-col">
+
+            </div>
+            <div class="kanban-col">
+
+            </div>
+            <div class="kanban-col">
+
+            </div>
+        </section>
+    </body>
+</html>

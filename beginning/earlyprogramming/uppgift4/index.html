@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>uppgift4</title>
+  </head>
+  <body>
+      <input type="button" value="API 50 CAL" id="btn0" onclick="add50CAL()">
+      <input type="button" value="HE 20mm" id="btn1" onclick="add20mm()">
+      <input type="button" value="APHE 45mm" id="btn2" onclick="add45mm()">
+      <ul id="cart">
+          <li></li>
+      </ul>
+      <label id="price!moms">Total: 0 kr</label>
+      <br>
+      <label id="price">Total VAT: 0 kr</label>
+      <input type="button" value="checkout" id="checkout">
+      <input type="button" value="Empty cart" id="empty" onclick="emptyCart()">
+    <script src="/src/main.js"></script>
+  </body>
+</html>

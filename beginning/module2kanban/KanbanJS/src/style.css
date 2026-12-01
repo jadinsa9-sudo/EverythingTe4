@@ -1,0 +1,23 @@
+body {
+    height: 80dvh;
+}
+
+.kanban-form {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 1rem;
+    gap: 1rem;
+}
+
+.kanban-container{
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+    height: 100%;
+}
+
+.kanban-col{
+    width: 100%;
+    border: 3px solid black;
+    border-radius: 10px;
+}
